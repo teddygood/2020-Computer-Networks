@@ -1,0 +1,25 @@
+# GNU build artifacts
+*.o
+*.d
+*.out
+build/
+
+# IDE metadata
+.vs/
+.vscode/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+*.suo
+*.user
+*.VC.db
+*.ipch
+
+# Generated network-lab data
+*.pcap
+*.pcapng
+assignment-*/input/
+assignment-*/output/
+assignment-*/results/
